@@ -1,1 +1,67 @@
 /* Your CSS here. */
+
+/* MP0 - profile card */
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+
+body {
+  font-family: Arial;
+  background: #ffffff; /* white page background */
+  line-height: 1.6;
+}
+
+.page {
+  min-height: 100%;
+  display: grid;
+  place-items: center; /* Center the card on the page: vertical + horizontal centering */
+}
+
+.card {
+  width: min(100%, 640px);
+  background: #eef2ff;
+  border-radius: 16px;
+  padding: 28px 28px 32px;
+  box-shadow: 0 10px 25px rgba(2, 6, 23, 0.12);
+  text-align: center; /* center headings & link */
+}
+
+.photo {
+  width: 150px; /* 150×150 photo*/
+  height: 150px;
+}
+
+h1 {
+  margin: 0 0 4px;
+  font-size: 1.75rem;
+  letter-spacing: 0.2px;
+}
+
+.email {
+  margin: 0 0 14px;
+  font-size: 1rem;
+  color: #475569;
+}
+
+.bio {
+  margin: 0 auto 20px;
+  max-width: 55ch;
+  color: #475569;
+  text-align: left;
+}
+
+a.github {
+  padding: 10px 16px;
+  background: #4f46e5;
+  color: #ffffff;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+a.github:hover,
+a.github:focus {
+  background: #4338ca;
+  transform: translateY(-1px);
+  outline: none;
+}
+a.github:active { transform: translateY(0); }
